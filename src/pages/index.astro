@@ -2,12 +2,39 @@
 import { Image } from "astro:assets";
 import Layout from "@/layouts/Layout.astro";
 import me from "@/assets/me.jpeg";
-import { ArrowUpRightIcon } from "@lucide/astro";
+import {
+  ArrowUpRightIcon,
+  BriefcaseBusinessIcon,
+  CodeIcon,
+  CogIcon,
+  GraduationCapIcon,
+  UserIcon,
+} from "@lucide/astro";
+import GithubIcon from "@/components/icons/github.astro";
+import XIcon from "@/components/icons/x.astro";
+import CIcon from "@/components/icons/c.astro";
+import JavaScriptIcon from "@/components/icons/javascript.astro";
+import PythonIcon from "@/components/icons/python.astro";
+import RustIcon from "@/components/icons/rust.astro";
+import ZigIcon from "@/components/icons/zig.astro";
+import HaskellIcon from "@/components/icons/haskell.astro";
+import OCamlIcon from "@/components/icons/ocaml.astro";
+import PHPIcon from "@/components/icons/php.astro";
+import TypeScriptIcon from "@/components/icons/typescript.astro";
+import GolangIcon from "@/components/icons/golang.astro";
+import NextJSIcon from "@/components/icons/nextjs.astro";
+import TanStackIcon from "@/components/icons/tanstack.astro";
+import ReactIcon from "@/components/icons/react.astro";
+import AstroIcon from "@/components/icons/astro.astro";
+import LaravelIcon from "@/components/icons/laravel.astro";
+import EffectIcon from "@/components/icons/effect.astro";
 ---
 
 <Layout title="Darcy Robson">
-  <main class="flex flex-col items-center justify-center h-screen w-full">
-    <div class="max-w-3xl w-full flex flex-col gap-4">
+  <main
+    class="flex flex-col items-center justify-center min-h-screen w-full px-6 py-16"
+  >
+    <div class="max-w-5xl w-full flex flex-col gap-6">
       <div class="flex flex-row justify-between items-center">
         <Image
           src={me}
@@ -18,56 +45,162 @@ import { ArrowUpRightIcon } from "@lucide/astro";
           class="flex flex-row gap-x-4 [&>a>svg]:size-5 [&>a>svg]:fill-current [&>a>svg]:hover:text-white/80"
         >
           <a href="https://github.com/drobson03">
-            <svg
-              role="img"
-              viewBox="0 0 24 24"
-              xmlns="http://www.w3.org/2000/svg"
-              ><title>GitHub</title><path
-                d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
-              ></path></svg
-            >
+            <GithubIcon />
           </a>
           <a href="https://x.com/drobson03">
-            <svg
-              role="img"
-              viewBox="0 0 24 24"
-              xmlns="http://www.w3.org/2000/svg"
-              ><title>X</title><path
-                d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"
-              ></path></svg
-            >
+            <XIcon />
           </a>
         </div>
       </div>
-      <h1 class="text-2xl font-semibold">Nice to meet you, I'm Darcy</h1>
-      <p>
-        I'm a software developer at <a
+      <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
+        Nice to meet you, I&apos;m
+        <span
+          class="bg-gradient-to-br from-blue-500 to-emerald-300 bg-clip-text text-transparent"
+          >Darcy</span
+        >
+      </h1>
+      <p class="text-gray-300 leading-relaxed">
+        I&apos;m a software developer at
+        <a
           class="text-[#F47B20] inline-flex items-center hover:text-[#F47B20]/90 hover:border-[#F47B20] border-transparent border-b -mb-[2px]"
           href="https://veracity.com.au"
           >Veracity <ArrowUpRightIcon class="size-5" /></a
         > and recent graduate of the University of Queensland in Australia &#x1F1E6;&#x1F1FA;.
       </p>
-      <h2 class="text-xl font-semibold">Education</h2>
-      <ul class="list-disc list-outside">
-        <li>
-          Bachelor of Mathematics (Data Analytics/Operations Research) @ UQ
-          [2025]
-        </li>
-        <li>Bachelor of Computer Science (Machine Learning) @ UQ [2025]</li>
-      </ul>
-      <h2 class="text-xl font-semibold">Background</h2>
-      <p>
-        I've been a hobbyist programmer for more than 10 years. My first foray
-        into programming as with Java. Since then, I've experimented with many
-        different languages, ranging from Python, JavaScript (TypeScript) all
-        the way to compiled languages such as C, Go and Rust. I've also toyed
-        with functional languages including Haskell (primarily) and OCaml.
-      </p>
-      <p>
-        Ever since I started, I knew I would ultimately end up in the software
-        industry - I've been employed professionally as a software developer
-        since January 2022.
-      </p>
+
+      <section class="grid grid-cols-1 gap-4">
+        <div
+          class="rounded-xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm"
+        >
+          <h2 class="text-xl font-semibold mb-2 flex items-center gap-x-2">
+            <GraduationCapIcon class="size-5" /> Education
+          </h2>
+          <ul class="list-disc list-outside pl-5 text-gray-300">
+            <li>
+              Bachelor of Mathematics (Data Analytics/Operations Research) — UQ
+              [2025]
+            </li>
+            <li>Bachelor of Computer Science (Machine Learning) — UQ [2025]</li>
+          </ul>
+        </div>
+        <div
+          class="rounded-xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm space-y-3"
+        >
+          <h2 class="text-xl font-semibold flex items-center gap-x-2">
+            <UserIcon class="size-5" /> Background
+          </h2>
+          <p class="text-gray-300 leading-relaxed">
+            I&apos;ve been a hobbyist programmer for more than 10 years. My
+            first foray into programming was with Java. Since then I&apos;ve
+            explored many languages — from Python and TypeScript to compiled
+            languages like C, Go, and Rust — and even functional languages,
+            Haskell, primarily, and OCaml.
+          </p>
+          <p class="text-gray-300 leading-relaxed">
+            I always knew I&apos;d end up in software, and that came to fruition
+            when I moved into a software development role at Veracity in January
+            2022.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="sm:col-span-2">
+            <div
+              class="rounded-xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm flex flex-col gap-y-4"
+            >
+              <h2 class="text-xl font-semibold flex items-center gap-x-2">
+                <BriefcaseBusinessIcon class="size-5" /> Professional Experience
+              </h2>
+              <div class="flex flex-col gap-y-4">
+                <div
+                  class="flex flex-col gap-y-2 bg-white/5 border border-white/10 rounded-lg p-4"
+                >
+                  <h3 class="text-lg font-medium">
+                    Veracity Business Solutions <span class="text-white/50"
+                      >04/2021 &mdash;</span
+                    >
+                  </h3>
+                  <h4 class="leading-relaxed font-medium">
+                    Software Developer <span class="text-white/50"
+                      >01/2022 &mdash;</span
+                    >
+                  </h4>
+                  <p class="text-gray-300 leading-relaxed">
+                    I&apos;ve been a software developer at Veracity since
+                    January 2022, working on a variety of projects.
+                    <ul class="list-disc list-outside pl-5 text-gray-300">
+                      <li>Software Consultancy (React/Next.js and React/TanStack Start, TypeScript + Azure Functions)</li>
+                      <li>iLearn Level 3 Support &amp; iLearn Extensions</li>
+                      <li>MyPDA</li>
+                      <li>Internal Process Improvement & Automation</li>
+                    </ul>
+                  </p>
+                  <h4 class="leading-relaxed font-medium">
+                    IT Managed Services Support Agent <span
+                      class="text-white/50">04/2021 &mdash; 01/2022</span
+                    >
+                  </h4>
+                  <p class="text-gray-300 leading-relaxed">
+                    My first role at Veracity was as an IT Managed Services
+                    Support Agent, where I provided technical support, focussed
+                    on a Windows &amp; Microsoft 365 operating environment, to
+                    clients via phone and email.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 gap-4">
+            <div
+              class="rounded-xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm flex flex-col gap-y-4"
+            >
+              <h2 class="text-xl font-semibold flex items-center gap-x-2">
+                <CodeIcon class="size-5" /> Programming Languages
+              </h2>
+              <h3 class="text-lg font-medium">
+                I&apos;m most comfortable with:
+              </h3>
+              <div class="flex flex-row flex-wrap gap-4 [&>svg]:size-10">
+                <TypeScriptIcon />
+                <JavaScriptIcon />
+                <PHPIcon />
+                <PythonIcon />
+              </div>
+              <h3 class="text-lg font-medium">
+                I&apos;ve got some experience with:
+              </h3>
+              <div class="flex flex-row flex-wrap gap-4 [&>svg]:size-10">
+                <GolangIcon />
+                <RustIcon />
+                <CIcon />
+              </div>
+              <h3 class="text-lg font-medium">I&apos;ve also dabbled in:</h3>
+              <div class="flex flex-row flex-wrap gap-4 [&>svg]:size-10">
+                <ZigIcon />
+                <HaskellIcon />
+                <OCamlIcon />
+              </div>
+            </div>
+            <div
+              class="rounded-xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm flex flex-col gap-y-4"
+            >
+              <h2 class="text-xl font-semibold flex items-center gap-x-2">
+                <CogIcon class="size-5" /> Frameworks & Tooling
+              </h2>
+              <div
+                class="flex flex-row justify-around flex-wrap gap-4 [&>svg]:size-10"
+              >
+                <NextJSIcon />
+                <TanStackIcon />
+                <ReactIcon />
+                <AstroIcon />
+                <LaravelIcon />
+                <EffectIcon />
+              </div>
+              <p class="mx-auto text-gray-300">...and <b>many more!</b></p>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
   </main>
 </Layout>

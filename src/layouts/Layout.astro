@@ -18,7 +18,14 @@ const { title } = Astro.props;
     <title>{title}</title>
     <ClientRouter />
   </head>
-  <body class="min-h-screen bg-stone-800 text-white">
+  <body
+    class="min-h-screen bg-stone-900 text-white antialiased relative selection:bg-white/10 selection:text-white"
+  >
+    <div
+      aria-hidden="true"
+      class="pointer-events-none absolute inset-0 -z-10 [background:radial-gradient(600px_200px_at_0%_0%,rgba(244,123,32,0.12),transparent),radial-gradient(600px_200px_at_100%_0%,rgba(255,255,255,0.08),transparent)]"
+    >
+    </div>
     <slot />
   </body>
 </html>
