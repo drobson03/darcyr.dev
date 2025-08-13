@@ -55,7 +55,7 @@ import EffectIcon from "@/components/icons/effect.astro";
       <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
         Nice to meet you, I&apos;m
         <span
-          class="bg-gradient-to-br from-blue-500 to-emerald-300 bg-clip-text text-transparent"
+          class="bg-gradient-to-r from-sky-400 via-emerald-300 to-sky-400 bg-[length:200%_200%] bg-clip-text text-transparent motion-safe:animate-[gradient-shift_6s_ease-in-out_infinite] drop-shadow-[0_0_20px_rgba(56,189,248,0.15)]"
           >Darcy</span
         >
       </h1>
@@ -63,7 +63,7 @@ import EffectIcon from "@/components/icons/effect.astro";
         I&apos;m a software developer at
         <a
           class="text-[#F47B20] inline-flex items-center hover:text-[#F47B20]/90 hover:border-[#F47B20] border-transparent border-b -mb-[2px]"
-          href="https://veracity.com.au"
+          href="https://veracity.com.au" target="_blank" rel="noopener noreferrer"
           >Veracity <ArrowUpRightIcon class="size-5" /></a
         > and recent graduate of the University of Queensland in Australia &#x1F1E6;&#x1F1FA;.
       </p>
@@ -78,9 +78,12 @@ import EffectIcon from "@/components/icons/effect.astro";
           <ul class="list-disc list-outside pl-5 text-gray-300">
             <li>
               Bachelor of Mathematics (Data Analytics/Operations Research) — UQ
-              [2025]
+              <span class="text-white/50">[2025]</span>
             </li>
-            <li>Bachelor of Computer Science (Machine Learning) — UQ [2025]</li>
+            <li>
+              Bachelor of Computer Science (Machine Learning) — UQ
+              <span class="text-white/50">[2025]</span>
+            </li>
           </ul>
         </div>
         <div
@@ -115,29 +118,29 @@ import EffectIcon from "@/components/icons/effect.astro";
                   class="flex flex-col gap-y-2 bg-white/5 border border-white/10 rounded-lg p-4"
                 >
                   <h3 class="text-lg font-medium">
-                    Veracity Business Solutions <span class="text-white/50"
-                      >04/2021 &mdash;</span
-                    >
+                    Veracity Business Solutions
+                    <span class="text-white/50">04/2021 &mdash;</span>
                   </h3>
                   <h4 class="leading-relaxed font-medium">
-                    Software Developer <span class="text-white/50"
-                      >01/2022 &mdash;</span
-                    >
+                    Software Developer
+                    <span class="text-white/50">01/2022 &mdash;</span>
                   </h4>
                   <p class="text-gray-300 leading-relaxed">
                     I&apos;ve been a software developer at Veracity since
                     January 2022, working on a variety of projects.
-                    <ul class="list-disc list-outside pl-5 text-gray-300">
-                      <li>Software Consultancy (React/Next.js and React/TanStack Start, TypeScript + Azure Functions)</li>
-                      <li>iLearn Level 3 Support &amp; iLearn Extensions</li>
-                      <li>MyPDA</li>
-                      <li>Internal Process Improvement & Automation</li>
-                    </ul>
                   </p>
+                  <ul class="list-disc list-outside pl-5 text-gray-300">
+                    <li>
+                      Software Consultancy (React/Next.js and React/TanStack Start,
+                      TypeScript + Azure Functions)
+                    </li>
+                    <li>iLearn Level 3 Support &amp; iLearn Extensions</li>
+                    <li>MyPDA</li>
+                    <li>Internal Process Improvement &amp; Automation</li>
+                  </ul>
                   <h4 class="leading-relaxed font-medium">
-                    IT Managed Services Support Agent <span
-                      class="text-white/50">04/2021 &mdash; 01/2022</span
-                    >
+                    IT Managed Services Support Agent
+                    <span class="text-white/50">04/2021 &mdash; 01/2022</span>
                   </h4>
                   <p class="text-gray-300 leading-relaxed">
                     My first role at Veracity was as an IT Managed Services
@@ -159,7 +162,7 @@ import EffectIcon from "@/components/icons/effect.astro";
               <h3 class="text-lg font-medium">
                 I&apos;m most comfortable with:
               </h3>
-              <div class="flex flex-row flex-wrap gap-4 [&>svg]:size-10">
+              <div class="flex flex-row flex-wrap gap-4 [&>svg]:size-10 motion-safe:[&>svg]:transition-transform motion-safe:[&>svg]:duration-300 motion-safe:[&>svg:hover]:-translate-y-1">
                 <TypeScriptIcon />
                 <JavaScriptIcon />
                 <PHPIcon />
@@ -168,13 +171,13 @@ import EffectIcon from "@/components/icons/effect.astro";
               <h3 class="text-lg font-medium">
                 I&apos;ve got some experience with:
               </h3>
-              <div class="flex flex-row flex-wrap gap-4 [&>svg]:size-10">
+              <div class="flex flex-row flex-wrap gap-4 [&>svg]:size-10 motion-safe:[&>svg]:transition-transform motion-safe:[&>svg]:duration-300 motion-safe:[&>svg:hover]:-translate-y-1">
                 <GolangIcon />
                 <RustIcon />
                 <CIcon />
               </div>
               <h3 class="text-lg font-medium">I&apos;ve also dabbled in:</h3>
-              <div class="flex flex-row flex-wrap gap-4 [&>svg]:size-10">
+              <div class="flex flex-row flex-wrap gap-4 [&>svg]:size-10 motion-safe:[&>svg]:transition-transform motion-safe:[&>svg]:duration-300 motion-safe:[&>svg:hover]:-translate-y-1">
                 <ZigIcon />
                 <HaskellIcon />
                 <OCamlIcon />
@@ -187,7 +190,7 @@ import EffectIcon from "@/components/icons/effect.astro";
                 <CogIcon class="size-5" /> Frameworks & Tooling
               </h2>
               <div
-                class="flex flex-row justify-around flex-wrap gap-4 [&>svg]:size-10"
+                class="flex flex-row justify-around flex-wrap gap-4 [&>svg]:size-10 motion-safe:[&>svg]:transition-transform motion-safe:[&>svg]:duration-300 motion-safe:[&>svg:hover]:-translate-y-1"
               >
                 <NextJSIcon />
                 <TanStackIcon />
