@@ -32,7 +32,7 @@ import EffectIcon from "@/components/icons/effect.astro";
 
 <Layout title="Darcy Robson">
   <main
-    class="flex flex-col items-center justify-center min-h-screen w-full px-6 py-16"
+    class="flex flex-col items-center justify-center min-h-screen w-full px-6 py-12"
   >
     <div class="max-w-5xl w-full flex flex-col gap-6">
       <div class="flex flex-row justify-between items-center">
@@ -53,7 +53,7 @@ import EffectIcon from "@/components/icons/effect.astro";
         </div>
       </div>
       <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
-        Nice to meet you, I&apos;m
+        Nice to meet you &mdash; I&apos;m
         <span
           class="bg-gradient-to-r from-sky-400 via-emerald-300 to-sky-400 bg-[length:200%_200%] bg-clip-text text-transparent motion-safe:animate-[gradient-shift_6s_ease-in-out_infinite] drop-shadow-[0_0_20px_rgba(56,189,248,0.15)]"
           >Darcy</span
@@ -63,9 +63,11 @@ import EffectIcon from "@/components/icons/effect.astro";
         I&apos;m a software developer at
         <a
           class="text-[#F47B20] inline-flex items-center hover:text-[#F47B20]/90 hover:border-[#F47B20] border-transparent border-b -mb-[2px]"
-          href="https://veracity.com.au" target="_blank" rel="noopener noreferrer"
+          href="https://veracity.com.au"
+          target="_blank"
+          rel="noopener noreferrer"
           >Veracity <ArrowUpRightIcon class="size-5" /></a
-        > and recent graduate of the University of Queensland in Australia &#x1F1E6;&#x1F1FA;.
+        > and a recent graduate of the University of Queensland in Australia &#x1F1E6;&#x1F1FA;.
       </p>
 
       <section class="grid grid-cols-1 gap-4">
@@ -93,16 +95,14 @@ import EffectIcon from "@/components/icons/effect.astro";
             <UserIcon class="size-5" /> Background
           </h2>
           <p class="text-gray-300 leading-relaxed">
-            I&apos;ve been a hobbyist programmer for more than 10 years. My
-            first foray into programming was with Java. Since then I&apos;ve
-            explored many languages — from Python and TypeScript to compiled
-            languages like C, Go, and Rust — and even functional languages,
-            Haskell, primarily, and OCaml.
+            I&apos;ve been coding for more than 10 years. I started with Java,
+            and since then I&apos;ve explored many languages, from Python and
+            TypeScript to compiled languages like C, Go, and Rust, as well as
+            functional languages like Haskell and OCaml.
           </p>
           <p class="text-gray-300 leading-relaxed">
-            I always knew I&apos;d end up in software, and that came to fruition
-            when I moved into a software development role at Veracity in January
-            2022.
+            I always knew I&apos;d work in software; that became reality when I
+            moved into a software development role at Veracity in January 2022.
           </p>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -119,34 +119,57 @@ import EffectIcon from "@/components/icons/effect.astro";
                 >
                   <h3 class="text-lg font-medium">
                     Veracity Business Solutions
-                    <span class="text-white/50">04/2021 &mdash;</span>
+                    <span class="text-white/50">04/2021 -</span>
                   </h3>
                   <h4 class="leading-relaxed font-medium">
                     Software Developer
-                    <span class="text-white/50">01/2022 &mdash;</span>
+                    <span class="text-white/50">01/2022 -</span>
                   </h4>
                   <p class="text-gray-300 leading-relaxed">
-                    I&apos;ve been a software developer at Veracity since
-                    January 2022, working on a variety of projects.
+                    I work across a variety of projects and services:
                   </p>
                   <ul class="list-disc list-outside pl-5 text-gray-300">
                     <li>
-                      Software Consultancy (React/Next.js and React/TanStack Start,
-                      TypeScript + Azure Functions)
+                      Software consultancy &mdash; integrations, automation, and
+                      end-to-end applications
                     </li>
-                    <li>iLearn Level 3 Support &amp; iLearn Extensions</li>
-                    <li>MyPDA</li>
-                    <li>Internal Process Improvement &amp; Automation</li>
+                    <li>
+                      Level 3 support and customisation of Queensland
+                      Government&apos;s iLearn learning management system, used
+                      by 16,000+ staff
+                    </li>
+                    <li>
+                      Performance development, planning, and management platform
+                      for Queensland Government departments
+                      <ul class="list-disc list-outside pl-5 text-gray-300">
+                        <li>
+                          Modernised the product by migrating from a deprecated
+                          PHP framework to Laravel, improving user experience
+                          and stability
+                        </li>
+                        <li>
+                          Productised into a configurable, easily deployable
+                          service, growing from ~2,000 users across 3
+                          departments to ~12,000 across 6
+                        </li>
+                        <li>
+                          Provided day-to-day technical support &amp; issue
+                          resolution for administrators
+                        </li>
+                      </ul>
+                    </li>
+                    <li>
+                      Internal process improvements and automation to support
+                      the IT Managed Services team and corporate reporting
+                    </li>
                   </ul>
                   <h4 class="leading-relaxed font-medium">
                     IT Managed Services Support Agent
-                    <span class="text-white/50">04/2021 &mdash; 01/2022</span>
+                    <span class="text-white/50">04/2021 - 01/2022</span>
                   </h4>
                   <p class="text-gray-300 leading-relaxed">
-                    My first role at Veracity was as an IT Managed Services
-                    Support Agent, where I provided technical support, focussed
-                    on a Windows &amp; Microsoft 365 operating environment, to
-                    clients via phone and email.
+                    Provided technical support to clients in a Windows and
+                    Microsoft 365 environment via phone and email.
                   </p>
                 </div>
               </div>
@@ -162,7 +185,9 @@ import EffectIcon from "@/components/icons/effect.astro";
               <h3 class="text-lg font-medium">
                 I&apos;m most comfortable with:
               </h3>
-              <div class="flex flex-row flex-wrap gap-4 [&>svg]:size-10 motion-safe:[&>svg]:transition-transform motion-safe:[&>svg]:duration-300 motion-safe:[&>svg:hover]:-translate-y-1">
+              <div
+                class="flex flex-row flex-wrap gap-4 [&>svg]:size-10 motion-safe:[&>svg]:transition-transform motion-safe:[&>svg]:duration-300 motion-safe:[&>svg:hover]:-translate-y-1"
+              >
                 <TypeScriptIcon />
                 <JavaScriptIcon />
                 <PHPIcon />
@@ -171,13 +196,17 @@ import EffectIcon from "@/components/icons/effect.astro";
               <h3 class="text-lg font-medium">
                 I&apos;ve got some experience with:
               </h3>
-              <div class="flex flex-row flex-wrap gap-4 [&>svg]:size-10 motion-safe:[&>svg]:transition-transform motion-safe:[&>svg]:duration-300 motion-safe:[&>svg:hover]:-translate-y-1">
+              <div
+                class="flex flex-row flex-wrap gap-4 [&>svg]:size-10 motion-safe:[&>svg]:transition-transform motion-safe:[&>svg]:duration-300 motion-safe:[&>svg:hover]:-translate-y-1"
+              >
                 <GolangIcon />
                 <RustIcon />
                 <CIcon />
               </div>
               <h3 class="text-lg font-medium">I&apos;ve also dabbled in:</h3>
-              <div class="flex flex-row flex-wrap gap-4 [&>svg]:size-10 motion-safe:[&>svg]:transition-transform motion-safe:[&>svg]:duration-300 motion-safe:[&>svg:hover]:-translate-y-1">
+              <div
+                class="flex flex-row flex-wrap gap-4 [&>svg]:size-10 motion-safe:[&>svg]:transition-transform motion-safe:[&>svg]:duration-300 motion-safe:[&>svg:hover]:-translate-y-1"
+              >
                 <ZigIcon />
                 <HaskellIcon />
                 <OCamlIcon />
