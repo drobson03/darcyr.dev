@@ -2,6 +2,7 @@
 import { Image } from "astro:assets";
 import Layout from "@/layouts/Layout.astro";
 import me from "@/assets/me.jpeg";
+import { ArrowUpRightIcon } from "@lucide/astro";
 ---
 
 <Layout title="Darcy Robson">
@@ -40,10 +41,21 @@ import me from "@/assets/me.jpeg";
       </div>
       <h1 class="text-2xl font-semibold">Nice to meet you, I'm Darcy</h1>
       <p>
-        I'm a university student (and soon to be a graduate) at the University
-        of Queensland in Australia &#x1F1E6;&#x1F1FA;, studying dual Bachelor of
-        Mathematics and Bachelor of Computer Science degrees.
+        I'm a software developer at <a
+          class="text-[#F47B20] inline-flex items-center hover:text-[#F47B20]/90 hover:border-[#F47B20] border-transparent border-b -mb-[2px]"
+          href="https://veracity.com.au"
+          >Veracity <ArrowUpRightIcon class="size-5" /></a
+        > and recent graduate of the University of Queensland in Australia &#x1F1E6;&#x1F1FA;.
       </p>
+      <h2 class="text-xl font-semibold">Education</h2>
+      <ul class="list-disc list-outside">
+        <li>
+          Bachelor of Mathematics (Data Analytics/Operations Research) @ UQ
+          [2025]
+        </li>
+        <li>Bachelor of Computer Science (Machine Learning) @ UQ [2025]</li>
+      </ul>
+      <h2 class="text-xl font-semibold">Background</h2>
       <p>
         I've been a hobbyist programmer for more than 10 years. My first foray
         into programming as with Java. Since then, I've experimented with many
