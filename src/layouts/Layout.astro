@@ -23,8 +23,14 @@ const { title } = Astro.props;
     class="min-h-screen bg-stone-900 text-white antialiased relative selection:bg-white/10 selection:text-white"
   >
     <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10">
-      <div class="absolute inset-0 [background:radial-gradient(600px_220px_at_0%_0%,rgba(244,123,32,0.12),transparent),radial-gradient(600px_220px_at_100%_0%,rgba(255,255,255,0.08),transparent)]"></div>
-      <div class="absolute inset-0 opacity-[0.03] [background-image:linear-gradient(#fff_1px,transparent_1px),linear-gradient(90deg,#fff_1px,transparent_1px)] [background-size:3.5rem_3.5rem] [background-position:0_0,0_0]"></div>
+      <div
+        class="absolute inset-0 [background:radial-gradient(600px_220px_at_0%_0%,rgba(244,123,32,0.12),transparent),radial-gradient(600px_220px_at_100%_0%,rgba(255,255,255,0.08),transparent)]"
+      >
+      </div>
+      <div
+        class="absolute inset-0 opacity-[0.03] [background-image:linear-gradient(#fff_1px,transparent_1px),linear-gradient(90deg,#fff_1px,transparent_1px)] [background-size:3.5rem_3.5rem] [background-position:0_0,0_0]"
+      >
+      </div>
     </div>
     <slot />
   </body>

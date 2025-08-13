@@ -8,6 +8,7 @@ import {
   CodeIcon,
   CogIcon,
   GraduationCapIcon,
+  MailIcon,
   UserIcon,
 } from "@lucide/astro";
 import GithubIcon from "@/components/icons/github.astro";
@@ -28,6 +29,7 @@ import ReactIcon from "@/components/icons/react.astro";
 import AstroIcon from "@/components/icons/astro.astro";
 import LaravelIcon from "@/components/icons/laravel.astro";
 import EffectIcon from "@/components/icons/effect.astro";
+import CppIcon from "@/components/icons/c-plusplus.astro";
 ---
 
 <Layout title="Darcy Robson">
@@ -42,8 +44,11 @@ import EffectIcon from "@/components/icons/effect.astro";
           class="size-24 aspect-square rounded-full"
         />
         <div
-          class="flex flex-row gap-x-4 [&>a>svg]:size-5 [&>a>svg]:fill-current [&>a>svg]:hover:text-white/80"
+          class="flex flex-row gap-x-6 [&>a>svg]:size-7 [&>a>svg]:fill-current [&>a>svg]:hover:text-white/80"
         >
+          <a href="mailto:me@darcyr.dev">
+            <MailIcon class="fill-none! size-7.5!" />
+          </a>
           <a href="https://github.com/drobson03">
             <GithubIcon />
           </a>
@@ -53,21 +58,17 @@ import EffectIcon from "@/components/icons/effect.astro";
         </div>
       </div>
       <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">
-        Nice to meet you &mdash; I&apos;m
-        <span
-          class="bg-gradient-to-r from-sky-400 via-emerald-300 to-sky-400 bg-[length:200%_200%] bg-clip-text text-transparent motion-safe:animate-[gradient-shift_6s_ease-in-out_infinite] drop-shadow-[0_0_20px_rgba(56,189,248,0.15)]"
-          >Darcy</span
-        >
+        Darcy Robson
       </h1>
       <p class="text-gray-300 leading-relaxed">
-        I&apos;m a software developer at
+        Software Developer at
         <a
           class="text-[#F47B20] inline-flex items-center hover:text-[#F47B20]/90 hover:border-[#F47B20] border-transparent border-b -mb-[2px]"
           href="https://veracity.com.au"
           target="_blank"
           rel="noopener noreferrer"
           >Veracity <ArrowUpRightIcon class="size-5" /></a
-        > and a recent graduate of the University of Queensland in Australia &#x1F1E6;&#x1F1FA;.
+        >
       </p>
 
       <section class="grid grid-cols-1 gap-4">
@@ -79,11 +80,11 @@ import EffectIcon from "@/components/icons/effect.astro";
           </h2>
           <ul class="list-disc list-outside pl-5 text-gray-300">
             <li>
-              Bachelor of Mathematics (Data Analytics/Operations Research) — UQ
+              Bachelor of Mathematics (Data Analytics/Operations Research) - UQ
               <span class="text-white/50">[2025]</span>
             </li>
             <li>
-              Bachelor of Computer Science (Machine Learning) — UQ
+              Bachelor of Computer Science (Machine Learning) - UQ
               <span class="text-white/50">[2025]</span>
             </li>
           </ul>
@@ -130,33 +131,18 @@ import EffectIcon from "@/components/icons/effect.astro";
                   </p>
                   <ul class="list-disc list-outside pl-5 text-gray-300">
                     <li>
-                      Software consultancy &mdash; integrations, automation, and
+                      Software consultancy - integrations, automation, and
                       end-to-end applications
                     </li>
                     <li>
                       Level 3 support and customisation of Queensland
-                      Government&apos;s iLearn learning management system, used
-                      by 16,000+ staff
+                      Government's iLearn learning management system
                     </li>
                     <li>
-                      Performance development, planning, and management platform
-                      for Queensland Government departments
-                      <ul class="list-disc list-outside pl-5 text-gray-300">
-                        <li>
-                          Modernised the product by migrating from a deprecated
-                          PHP framework to Laravel, improving user experience
-                          and stability
-                        </li>
-                        <li>
-                          Productised into a configurable, easily deployable
-                          service, growing from ~2,000 users across 3
-                          departments to ~12,000 across 6
-                        </li>
-                        <li>
-                          Provided day-to-day technical support &amp; issue
-                          resolution for administrators
-                        </li>
-                      </ul>
+                      Modernisation, continued development and day-to-day
+                      support of the performance development, planning, and
+                      management platform used by various Queensland Government
+                      Departments
                     </li>
                     <li>
                       Internal process improvements and automation to support
@@ -168,8 +154,9 @@ import EffectIcon from "@/components/icons/effect.astro";
                     <span class="text-white/50">04/2021 - 01/2022</span>
                   </h4>
                   <p class="text-gray-300 leading-relaxed">
-                    Provided technical support to clients in a Windows and
-                    Microsoft 365 environment via phone and email.
+                    Provided technical support to clients via phone and email in
+                    a variety of environments including Windows and Microsoft
+                    365.
                   </p>
                 </div>
               </div>
@@ -186,30 +173,47 @@ import EffectIcon from "@/components/icons/effect.astro";
                 I&apos;m most comfortable with:
               </h3>
               <div
-                class="flex flex-row flex-wrap gap-4 [&>svg]:size-10 motion-safe:[&>svg]:transition-transform motion-safe:[&>svg]:duration-300 motion-safe:[&>svg:hover]:-translate-y-1"
+                class="flex flex-row flex-wrap gap-4 [&_svg]:size-10 motion-safe:[&_svg]:transition-transform motion-safe:[&_svg]:duration-300 motion-safe:[&_svg:hover]:-translate-y-1"
               >
-                <TypeScriptIcon />
+                <a href="https://typescriptlang.org">
+                  <TypeScriptIcon />
+                </a>
                 <JavaScriptIcon />
-                <PHPIcon />
-                <PythonIcon />
+                <a href="https://php.net">
+                  <PHPIcon />
+                </a>
+                <a href="https://python.org">
+                  <PythonIcon />
+                </a>
               </div>
               <h3 class="text-lg font-medium">
                 I&apos;ve got some experience with:
               </h3>
               <div
-                class="flex flex-row flex-wrap gap-4 [&>svg]:size-10 motion-safe:[&>svg]:transition-transform motion-safe:[&>svg]:duration-300 motion-safe:[&>svg:hover]:-translate-y-1"
+                class="flex flex-row flex-wrap gap-4 [&_svg]:size-10 motion-safe:[&_svg]:transition-transform motion-safe:[&_svg]:duration-300 motion-safe:[&_svg:hover]:-translate-y-1"
               >
-                <GolangIcon />
-                <RustIcon />
+                <a href="https://go.dev">
+                  <GolangIcon />
+                </a>
+                <a href="https://rust-lang.org">
+                  <RustIcon />
+                </a>
                 <CIcon />
               </div>
               <h3 class="text-lg font-medium">I&apos;ve also dabbled in:</h3>
               <div
-                class="flex flex-row flex-wrap gap-4 [&>svg]:size-10 motion-safe:[&>svg]:transition-transform motion-safe:[&>svg]:duration-300 motion-safe:[&>svg:hover]:-translate-y-1"
+                class="flex flex-row flex-wrap gap-4 [&_svg]:size-10 motion-safe:[&_svg]:transition-transform motion-safe:[&_svg]:duration-300 motion-safe:[&_svg:hover]:-translate-y-1"
               >
-                <ZigIcon />
-                <HaskellIcon />
-                <OCamlIcon />
+                <CppIcon />
+                <a href="https://ziglang.org">
+                  <ZigIcon />
+                </a>
+                <a href="https://haskell.org">
+                  <HaskellIcon />
+                </a>
+                <a href="https://ocaml.org">
+                  <OCamlIcon />
+                </a>
               </div>
             </div>
             <div
@@ -219,14 +223,26 @@ import EffectIcon from "@/components/icons/effect.astro";
                 <CogIcon class="size-5" /> Frameworks & Tooling
               </h2>
               <div
-                class="flex flex-row justify-around flex-wrap gap-4 [&>svg]:size-10 motion-safe:[&>svg]:transition-transform motion-safe:[&>svg]:duration-300 motion-safe:[&>svg:hover]:-translate-y-1"
+                class="flex flex-row justify-around flex-wrap gap-4 [&_svg]:size-10 motion-safe:[&_svg]:transition-transform motion-safe:[&_svg]:duration-300 motion-safe:[&_svg:hover]:-translate-y-1"
               >
-                <NextJSIcon />
-                <TanStackIcon />
-                <ReactIcon />
-                <AstroIcon />
-                <LaravelIcon />
-                <EffectIcon />
+                <a href="https://nextjs.org">
+                  <NextJSIcon />
+                </a>
+                <a href="https://tanstack.com/start/latest">
+                  <TanStackIcon />
+                </a>
+                <a href="https://react.dev">
+                  <ReactIcon />
+                </a>
+                <a href="https://astro.build">
+                  <AstroIcon />
+                </a>
+                <a href="https://laravel.com">
+                  <LaravelIcon />
+                </a>
+                <a href="https://effect.website">
+                  <EffectIcon />
+                </a>
               </div>
               <p class="mx-auto text-gray-300">...and <b>many more!</b></p>
             </div>
